@@ -15,9 +15,13 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await entry.render();
 const meta = entry.data;
+const briefs = (await getCollection("research", ({ data }) =>
+  data.series === entry.slug && (data.status ?? "published") === "published"
+)).sort((a, b) => b.data.date.localeCompare(a.data.date));
 ---
 
 <Layout title={meta.title} siteName={siteName}>
+  {meta.series && <p style="font-size:14px; margin:0 0 18px;"><a href={`/research/${meta.series}`} style="color:#374151;">← Back to the research project</a></p>}
   <header style="margin-bottom: 18px;">
     <div style="font-size:12px; color:#6b7280; letter-spacing:0.08em; text-transform:uppercase;">
       {(meta.tag ?? "Published")} · {meta.date}{meta.version ? ` · ${meta.version}` : ""}
@@ -42,7 +46,29 @@ const meta = entry.data;
     ) : null}
   </header>
 
+  {briefs.length > 0 && (
+    <section class="brief-archive" aria-label="Daily briefing archive">
+      <h2>Daily briefing archive</h2>
+      {briefs.map((brief, i) => (
+        <a class="brief-row" href={`/research/${brief.slug}`}>
+          <div class="brief-date">{brief.data.date}{i === 0 ? " · Latest" : ""}</div>
+          <div class="brief-title">{brief.data.title}</div>
+          <div class="brief-summary">{brief.data.summary}</div>
+        </a>
+      ))}
+    </section>
+  )}
   <article style="color:#111827; line-height:1.8; max-width: 860px;">
     <Content />
   </article>
 </Layout>
+
+<style>
+  .brief-archive { max-width: 860px; margin: 28px 0; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; }
+  .brief-archive h2 { font-size: 16px; margin: 0; padding: 14px 16px; background: #f9fafb; color: #111827; }
+  .brief-row { display: block; padding: 14px 16px; border-top: 1px solid #e5e7eb; text-decoration: none; color: #111827; }
+  .brief-row:hover { background: #fafafa; }
+  .brief-date { font-size: 12px; color: #6b7280; }
+  .brief-title { font-size: 16px; font-weight: 700; margin: 4px 0; }
+  .brief-summary { font-size: 13px; color: #374151; line-height: 1.6; }
+</style>

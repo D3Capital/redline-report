@@ -5,7 +5,12 @@ import { getCollection } from "astro:content";
 const title = "Research";
 
 // 拉取 research 集合
-const posts = await getCollection("research");
+const allPosts = await getCollection("research");
+// Serial briefings belong to their project archive, not the main report index.
+const posts = allPosts.filter((p) => !p.data.series);
+const latestBrief = (slug: string) => allPosts
+  .filter((p) => p.data.series === slug && (p.data.status ?? "published") === "published")
+  .sort((a, b) => b.data.date.localeCompare(a.data.date))[0];
 
 // 统一排序：先 Published，再 Upcoming，再 Archived；每组按日期倒序
 const statusRank = (s: string) =>
@@ -89,18 +94,24 @@ const fmt = (d: Date | null) =>
     <div class="card">
       <div class="label">RESEARCH PIPELINE</div>
       <div class="title">Work in progress</div>
-      <div class="meta">Pre-publication research</div>
+      <div class="meta">Ongoing and pre-publication research</div>
       <p class="desc">
-        Ongoing research and developing theses appear here before publication.
+        Active research projects and developing theses appear here.
       </p>
       {upcoming.length > 0 ? (
         <ul class="list">
-          {upcoming.slice(0, 3).map((p) => (
-            <li>
+          {upcoming.slice(0, 3).map((p) => {
+            const brief = latestBrief(p.slug);
+            return <li>
               <a href={`/research/${p.slug}`}>{p.title}</a>
-              <span class="tag">Upcoming</span>
-            </li>
-          ))}
+              <span class="tag">{brief ? "Ongoing" : "Upcoming"}</span>
+              {brief && (
+                <div class="brief-link">
+                  <a href={`/research/${brief.slug}`}>Latest briefing · {brief.data.date}</a>
+                </div>
+              )}
+            </li>;
+          })}
         </ul>
       ) : (
         <p class="muted">No research in progress yet.</p>
@@ -186,6 +197,8 @@ const fmt = (d: Date | null) =>
   .list { margin: 10px 0 0; padding-left: 18px; color: #111827; }
   .list li { margin: 6px 0; }
   .list a { color: #111827; text-decoration: none; font-weight: 700; }
+  .brief-link { margin-top: 4px; font-size: 12px; }
+  .brief-link a { font-weight: 500; color: #4b5563; text-decoration: underline; }
   .tag { font-size: 11px; margin-left: 8px; padding: 2px 8px; border-radius: 999px; border: 1px solid #e5e7eb; color: #6b7280; }
 
   .index { max-width: 960px; margin: 0 auto; padding: 16px 16px 48px; }
