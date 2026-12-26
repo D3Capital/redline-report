@@ -1,51 +1,51 @@
 ---
-title: "生猪周期：母猪减少433万头，为什么猪价仍在探底？"
+title: "China's Hog Cycle: Why Are Prices Still Falling After the Sow Herd Shrank by 4.33 Million?"
 date: "2026-12-26"
-summary: "生猪行业已进入深度亏损，母猪存栏同比下降10.7%，但猪肉产量仍在增长。以企业成本、现金流和2027年月度供需模型检验周期反转及期货定价。"
+summary: "China's hog industry faces deep losses. The breeding sow herd has fallen 10.7% year on year, yet pork output is still growing. We examine producer costs, liquidity, and 2027 monthly supply and demand to test the recovery thesis and futures pricing."
 tag: "Published"
 version: "v1.0"
 tickers: ["DCE: LH"]
 ---
 
-*研究数据截止：2026年12月25日（日盘）。Redline Report · 商品周期研究 001。*
+*Research cutoff: December 25, 2026 (day session). Redline Report — Commodity Cycle Research 001.*
 
-## 核心观点
+## Investment thesis
 
-**生猪的主要矛盾已经从“是否亏损”转向“母猪去化何时真正转化为猪肉供给收缩”。** 当前价格低于主要上市猪企披露的养殖完全成本，产能去化已有官方数据确认；但供给仍有体重、生产效率和在栏育肥猪的缓冲。远月期货已经部分计入复苏，低价本身不等于错误定价。
+**The central question in China's hog cycle is no longer whether producers are losing money, but when the contraction in the breeding herd will translate into a meaningful decline in pork supply.** Current prices are below disclosed full production costs at major listed producers, and official statistics confirm a shrinking sow herd. Higher slaughter weights, productivity and the existing pipeline of finishing pigs, however, can delay the supply response. Deferred futures already reflect part of the anticipated recovery. A low nominal price is not necessarily a mispricing.
 
-## 1. 产能去化：事实与传导
+## 1. The breeding herd: observed contraction and transmission
 
-| 指标 | 2026年三季度末或前三季度 | 同比 |
+| Indicator | Q3 end or first nine months of 2026 | YoY |
 |---|---:|---:|
-| 能繁母猪存栏 | 3,602万头 | -10.7% |
-| 生猪存栏 | 42,533万头 | -2.6% |
-| 生猪出栏 | 53,739万头 | +1.4% |
-| 猪肉产量 | 4,508万吨 | +3.2% |
+| Breeding sow inventory | 36.02 million head | -10.7% |
+| Hog inventory | 425.33 million head | -2.6% |
+| Hogs marketed | 537.39 million head | +1.4% |
+| Pork production | 45.08 million tonnes | +3.2% |
 
-来源：[国家统计局，前三季度农业生产解读](https://www.stats.gov.cn/xxgk/jd/sjjd2020/202610/t20261019_1965646.html)。
+Source: [National Bureau of Statistics of China, first three quarters of 2026 agricultural production review](https://www.stats.gov.cn/xxgk/jd/sjjd2020/202610/t20261019_1965646.html).
 
-能繁母猪较上年减少433万头，已低于3,750万头正常保有量（96.0%）。但同期猪肉产量同比仍增长3.2%。这正是“减母未减肉”的实质：产能存量减少并不立即减少当期出栏，单头生产效率和出栏重量同样影响吨位供给。
+The sow herd fell by 4.33 million head year on year, reaching 96.0% of the policy benchmark of 37.50 million. Yet pork production increased 3.2%. Fewer sows have not immediately translated into less meat: breeding productivity and slaughter weights also determine tonnage.
 
-从配种到商品猪出栏通常需要约10个月，三季度去化对2027年二、三季度供给可能产生明显影响；实际滞后会随补栏、疫病及出栏节奏改变。母猪净减少不是433万头永久退出的养殖产能，更不是未来一定会减少10.7%的猪肉产量。
+The cycle from mating to marketable hogs generally takes around ten months. The third-quarter reduction could increasingly affect supply in Q2 and Q3 2027, although restocking, disease and marketing schedules may change the timing. The observed net reduction of 4.33 million sows does not establish permanent farm closures or a future 10.7% decline in pork production.
 
-## 2. 成本曲线：低价正在产生真实经营压力
+## 2. Cost curve: low prices are creating genuine operating pressure
 
-三家上市企业样本，按2026年11月公告销售头数排序并加权；成本采用同期公开披露。
+A three-producer sample weighted by reported November 2026 sales volumes, using disclosed production costs for the same month.
 
-| 企业 | 样本销量（万头） | 完全/综合成本（元/kg） | 商品猪售价（元/kg） | 样本销量占比 |
+| Producer | Sales (10,000 head) | Full / comprehensive cost (CNY/kg) | Selling price (CNY/kg) | Sample sales weight |
 |---|---:|---:|---:|---:|
-| 牧原股份 | 598.90 | 11.40 | 8.93 | 60.90% |
-| 温氏股份 | 358.82 | 11.40 | 9.18 | 36.49% |
-| 巨星农牧 | 25.72 | 11.70 | 9.99 | 2.62% |
-| 合计/加权 | 983.44 | 11.41 | — | 100% |
+| Muyuan Foods | 598.90 | 11.40 | 8.93 | 60.90% |
+| Wens Foodstuff | 358.82 | 11.40 | 9.18 | 36.49% |
+| Leshan Giantstar Farming & Husbandry | 25.72 | 11.70 | 9.99 | 2.62% |
+| Total / weighted | 983.44 | 11.41 | — | 100% |
 
-以标准出栏体重120kg、参考价格9.90元/kg测算，样本加权完全成本亏损约181元/头。价格低于三家公布的完全成本，但这不是实际单头财务亏损的精确计算，也不意味着100%全国养殖产能亏损。温氏销量含毛猪及鲜品，各企业成本口径不完全可比；销售权重不是名义产能权重。
+At a standardized market weight of 120 kg and a reference price of CNY 9.90/kg, the sample's weighted full-cost loss is approximately CNY 181 per head. Prices are below all three disclosed cost figures. This is a standardized estimate, not an exact realized financial loss, nor evidence that 100% of China's hog capacity is loss-making. Wens reports sales including both live hogs and fresh products; cost definitions are not fully comparable, and sales weights are not installed-capacity weights.
 
-公告与成本来源：[牧原11月销售](https://static.cninfo.com.cn/finalpage/2026-12-08/1225711881.PDF)、[牧原成本披露转述](https://www.boyar.cn/article/1272807.html)、[温氏11月销售](https://static.cninfo.com.cn/finalpage/2026-12-07/1225710579.PDF)、[温氏成本](https://www.cfi.cn/newspage.aspx?id=20261221000452)、[巨星11月销售](https://static.cninfo.com.cn/finalpage/2026-12-08/1225710566.PDF)、[巨星成本](https://www.stcn.com/article/detail/4391741.html)。参考现货为12月24日Mysteel样本均价，[行情入口](https://list1.mysteel.com/zhishi/jrszxhjg.html)。
+Sources: [Muyuan November sales](https://static.cninfo.com.cn/finalpage/2026-12-08/1225711881.PDF), [Muyuan cost disclosure, reported by Boyar](https://www.boyar.cn/article/1272807.html), [Wens November sales](https://static.cninfo.com.cn/finalpage/2026-12-07/1225710579.PDF), [Wens cost disclosure](https://www.cfi.cn/newspage.aspx?id=20261221000452), [Giantstar November sales](https://static.cninfo.com.cn/finalpage/2026-12-08/1225710566.PDF), [Giantstar cost disclosure](https://www.stcn.com/article/detail/4391741.html). The reference spot price is the December 24 Mysteel sample average; [market data page](https://list1.mysteel.com/zhishi/jrszxhjg.html).
 
-新希望披露2026年10月运营场线出栏肥猪完全成本11.6元/kg、现金成本10.6元/kg。按不同销售价格和120kg标准猪测算：
+New Hope disclosed October 2026 full and cash costs of CNY 11.6/kg and CNY 10.6/kg, respectively, for finished hogs marketed from operating farms. The following sensitivity analysis uses a standardized 120 kg hog.
 
-| 价格（元/kg） | 完全成本盈亏（元/头） | 现金成本差额（元/头） |
+| Selling price (CNY/kg) | Full-cost margin (CNY/head) | Cash-cost contribution (CNY/head) |
 |---:|---:|---:|
 | 8.5 | -372 | -252 |
 | 9.0 | -312 | -192 |
@@ -53,63 +53,67 @@ tickers: ["DCE: LH"]
 | 10.6 | -120 | 0 |
 | 11.6 | 0 | +120 |
 
-来源：[经济参考报，2026年12月2日](https://www.jjckb.cn/20261202/c50c628cfc3648669ea90d14ce8dde7d/c.html)。这是一家企业的现金成本敏感度，不是全国现金成本曲线。
+Source: [Economic Information Daily, December 2, 2026](https://www.jjckb.cn/20261202/c50c628cfc3648669ea90d14ce8dde7d/c.html). This is a single-company cash-cost sensitivity, not a national cash-cost curve.
 
-## 3. 财务压力：谁能熬过低价？
+## 3. Financial stress: who can withstand low prices?
 
-2026年三季报合并口径，单位亿元。
+Consolidated financial statements for the first nine months and third-quarter end of 2026. Monetary figures in CNY 100 million.
 
-| 公司 | 现金及现金等价物 | 短期借款+一年内到期非流动负债 | 现金覆盖率 | 前三季经营现金流减长期资产购建支出 |
+| Company | Cash and cash equivalents | Short-term borrowings + current portion of non-current liabilities | Cash coverage | Nine-month operating cash flow less purchases of long-term assets |
 |---|---:|---:|---:|---:|
-| 牧原 | 200.70 | 706.98 | 28.4% | -57.35 |
-| 温氏 | 32.63 | 147.64 | 22.1% | -99.07 |
-| 新希望 | 76.65 | 183.31 | 41.8% | +8.91 |
-| 正邦 | 9.97 | 6.97 | 143.0% | -12.91 |
-| 天邦 | 0.50 | 37.04 | 1.4% | +2.99 |
-| 神农 | 3.93 | 9.49 | 41.4% | -12.30 |
+| Muyuan | 200.70 | 706.98 | 28.4% | -57.35 |
+| Wens | 32.63 | 147.64 | 22.1% | -99.07 |
+| New Hope | 76.65 | 183.31 | 41.8% | +8.91 |
+| Zhengbang | 9.97 | 6.97 | 143.0% | -12.91 |
+| Tech-bank Food | 0.50 | 37.04 | 1.4% | +2.99 |
+| Shennong Group | 3.93 | 9.49 | 41.4% | -12.30 |
 
-财务来源：[牧原三季报](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-30/2e88ccdf-b8ec-4a52-8663-69ecaca1d3f4.PDF)、[温氏三季报](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80060671&gather=1&id=12652537)、[新希望三季报](https://static.cninfo.com.cn/finalpage/2026-10-31/1225646819.PDF)、[正邦三季报转载](https://jinguxun.com/article/news/10991691)、[天邦三季报](https://static.cninfo.com.cn/finalpage/2026-10-15/1225604531.PDF)、[神农三季报](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12664351&stockid=605296)。
+Financial sources: [Muyuan Q3 report](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-30/2e88ccdf-b8ec-4a52-8663-69ecaca1d3f4.PDF), [Wens Q3 report](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80060671&gather=1&id=12652537), [New Hope Q3 report](https://static.cninfo.com.cn/finalpage/2026-10-31/1225646819.PDF), [Zhengbang Q3 report, republished](https://jinguxun.com/article/news/10991691), [Tech-bank Q3 report](https://static.cninfo.com.cn/finalpage/2026-10-15/1225604531.PDF), [Shennong Q3 report](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12664351&stockid=605296).
 
-现金覆盖率只是简化的流动性筛查指标，不含授信续作、应付账款、其他债务、资产处置及资金限制；经营现金流减购建支出也不是严格的自由现金流。不能据此预测哪一家企业将在特定月份退出。负现金流和真实产能净减少是需要分别确认的两类事件。
+Cash coverage is a simplified liquidity-screening metric. It excludes credit-line renewals, trade payables, other liabilities, asset disposals and restrictions on funds. Operating cash flow less long-term asset purchases is also only a proxy, not a rigorous free-cash-flow measure. These figures cannot establish when any particular producer will exit. Negative cash flow and an observable reduction in productive capacity are distinct events requiring separate confirmation.
 
-## 4. 2027年度与月度供需情景
+## 4. Annual and monthly supply-demand scenarios for 2027
 
-美国农业部2026年10月预测中国2026年猪肉产量5,968万吨、2027年5,835万吨，下降约2.2%。预测的2027年进口82万吨、出口20万吨，净供给5,897万吨。来源：[USDA FAS，Livestock and Poultry: World Markets and Trade，2026年10月](https://apps.fas.usda.gov/psdonline/circulars/2026/10/livestock_poultry.pdf)。
+The USDA's October 2026 forecast puts Chinese pork production at 59.68 million tonnes in 2026 and 58.35 million tonnes in 2027, a decline of approximately 2.2%. Projected 2027 imports and exports are 0.82 and 0.20 million tonnes, respectively, implying net available supply of 58.97 million tonnes before any separate inventory adjustment.
 
-以下是Redline研究情景，并非官方预测（单位：万吨，价格为元/kg）。自主需求以2026年USDA消费估计6,035.5万吨为基准，悲观、中性、乐观分别假设下降3%、下降1%、持平；贸易与库存假设独立列示。
+Source: [USDA Foreign Agricultural Service, Livestock and Poultry: World Markets and Trade, October 2026](https://apps.fas.usda.gov/psdonline/circulars/2026/10/livestock_poultry.pdf).
 
-| 情景 | 产量 | 净进口 | 假设库存释放 | 可用供给 | 参考需求 | 供给减参考需求 | 加权模型价 |
+The following are Redline scenario calculations, not official forecasts. The 2026 USDA consumption estimate of 60.355 million tonnes serves as the reference demand base. Autonomous demand changes of -3%, -1% and 0% are assumed in the bear, base and bull cases, respectively. Trade and inventory assumptions are stated separately.
+
+Volumes in 10,000 tonnes; model prices in CNY/kg.
+
+| Scenario | Production | Net imports | Assumed stock release | Available supply | Reference demand | Supply less reference demand | Weighted model price |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 悲观 | 5968 | 70 | 12 | 6050 | 5854.4 | +195.6 | 9.21 |
-| 中性 | 5835 | 62 | 0 | 5897 | 5975.1 | -78.1 | 11.15 |
-| 乐观 | 5650 | 62 | 0 | 5712 | 6035.5 | -323.5 | 13.39 |
+| Bear | 5968 | 70 | 12 | 6050 | 5854.4 | +195.6 | 9.21 |
+| Base | 5835 | 62 | 0 | 5897 | 5975.1 | -78.1 | 11.15 |
+| Bull | 5650 | 62 | 0 | 5712 | 6035.5 | -323.5 | 13.39 |
 
-中性月度模型：参考需求指固定参考价格下的假设需求，不等于实际消费；差额为价格调整前的压力指标，不能视为实际库存变化。
+Monthly base case: reference demand is hypothetical demand at a fixed reference price, not observed consumption. The balance is a measure of pressure before price adjustment, not an actual inventory change.
 
-| 2027月 | 国内产量 | 可用供给 | 参考需求 | 差额 | 模型清算价 |
+| 2027 month | Production | Available supply | Reference demand | Balance | Model clearing price (CNY/kg) |
 |---|---:|---:|---:|---:|---:|
-| 1 | 756.5 | 761.7 | 743.3 | +18.4 | 9.52 |
-| 2 | 429.4 | 434.5 | 419.8 | +14.7 | 9.15 |
-| 3 | 519.4 | 524.5 | 507.8 | +16.7 | 9.23 |
-| 4 | 487.2 | 492.4 | 485.7 | +6.6 | 9.95 |
-| 5 | 499.3 | 504.5 | 505.3 | -0.8 | 10.56 |
-| 6 | 450.8 | 456.0 | 460.7 | -4.8 | 10.95 |
-| 7 | 435.5 | 440.7 | 449.6 | -9.0 | 11.38 |
-| 8 | 433.6 | 438.7 | 452.2 | -13.5 | 11.85 |
-| 9 | 463.9 | 469.1 | 488.9 | -19.8 | 12.39 |
-| 10 | 386.0 | 391.2 | 411.0 | -19.9 | 12.80 |
-| 11 | 423.7 | 428.8 | 455.9 | -27.1 | 13.41 |
-| 12 | 549.8 | 555.0 | 594.8 | -39.8 | 13.85 |
+| Jan | 756.5 | 761.7 | 743.3 | +18.4 | 9.52 |
+| Feb | 429.4 | 434.5 | 419.8 | +14.7 | 9.15 |
+| Mar | 519.4 | 524.5 | 507.8 | +16.7 | 9.23 |
+| Apr | 487.2 | 492.4 | 485.7 | +6.6 | 9.95 |
+| May | 499.3 | 504.5 | 505.3 | -0.8 | 10.56 |
+| Jun | 450.8 | 456.0 | 460.7 | -4.8 | 10.95 |
+| Jul | 435.5 | 440.7 | 449.6 | -9.0 | 11.38 |
+| Aug | 433.6 | 438.7 | 452.2 | -13.5 | 11.85 |
+| Sep | 463.9 | 469.1 | 488.9 | -19.8 | 12.39 |
+| Oct | 386.0 | 391.2 | 411.0 | -19.9 | 12.80 |
+| Nov | 423.7 | 428.8 | 455.9 | -27.1 | 13.41 |
+| Dec | 549.8 | 555.0 | 594.8 | -39.8 | 13.85 |
 
-公式：清算价 = 10.5 × (参考需求 / 可用供给)^4。10.5为2026年6—8月全国生猪出场价平均值的近似，其有效需求弹性0.25是主观假设，并非实证估计。季节权重由2026年季度产量、2024年规模以上定点屠宰月度分布推算，2027春节错位未单独校准。全国冻品库存总量尚未取得，贸易按月均分、供给去化路径亦是情景假设。模型未经样本外回测。
+Model: clearing price = 10.5 × (reference demand / available supply)^4. The CNY 10.5/kg anchor approximates the average national farm-gate hog price in June–August 2026. The effective demand elasticity of 0.25 is an assumed calibration, not an empirically estimated parameter. Seasonal weights are inferred from 2026 quarterly output and the 2024 monthly slaughter distribution for designated large-scale slaughterhouses. The timing of the 2027 Lunar New Year has not been separately calibrated. A complete national frozen-pork inventory series is unavailable, and trade is allocated evenly across months. The de-stocking path is also a scenario assumption. The model has not been validated out of sample.
 
-**中性情景在5月首次出现参考需求缺口，乐观情景在4月，悲观情景全年过剩。** 因此二季度只是有条件的验证窗口，不是已确定的拐点。
+**The base case first shows a shortfall relative to reference demand in May; the bull case in April; the bear case retains a surplus throughout the year.** Q2 is therefore a conditional window for testing the recovery thesis, not a confirmed turning point.
 
-## 5. 期货定价：复苏不是市场尚未发现的秘密
+## 5. Futures pricing: the recovery is not an undiscovered story
 
-12月25日日盘第三方行情及三情景对应月份清算价，统一元/kg（期货原报价元/吨除以1,000）。
+December 25 day-session third-party futures quotes and the corresponding monthly scenario clearing prices. All figures are expressed in CNY/kg; original futures quotes in CNY/tonne are divided by 1,000.
 
-| 合约 | 期货报价 | 悲观 | 中性 | 乐观 | 中性相对期价 |
+| Contract | Futures quote | Bear | Base | Bull | Base vs. futures |
 |---|---:|---:|---:|---:|---:|
 | LH2701 | 8.605 | 8.87 | 9.52 | 9.83 | +10.7% |
 | LH2703 | 8.535 | 8.70 | 9.23 | 10.07 | +8.1% |
@@ -118,21 +122,21 @@ tickers: ["DCE: LH"]
 | LH2709 | 11.905 | 9.54 | 12.39 | 16.18 | +4.1% |
 | LH2711 | 12.300 | 9.70 | 13.41 | 18.32 | +9.1% |
 
-报价为12月25日行情快照，不是官方结算价。来源：[证券之星生猪行情](https://quote.stockstar.com/futures/dcelh.html)、[Mysteel主力收盘交叉核对](https://m.mysteel.com/hot/478551.html)。主力LH2703收8535元/吨，当日结算价8575元/吨。
+Quotes are December 25 market snapshots, not official settlement prices. Sources: [Stockstar hog futures data](https://quote.stockstar.com/futures/dcelh.html), [Mysteel active-contract close cross-check](https://m.mysteel.com/hot/478551.html). The active LH2703 contract closed at CNY 8,535/tonne, with a settlement price of CNY 8,575/tonne.
 
-LH2709较LH2703升水3,370元/吨；市场已对下半年修复计入相当幅度。中性模型下，2709相对期价约4.1%的差距小于模型本身的不确定性。缺少经过历史验证的情景概率、基差分布和交易成本，因此不能把该差价认定为正收益期望。期货有杠杆、逐日结算、展期及交割风险。
+LH2709 trades CNY 3,370/tonne above LH2703, indicating that a substantial second-half recovery is already reflected in the forward curve. Under the base case, the approximately 4.1% difference between the September model price and futures price is smaller than the uncertainty of the model itself. Without historically validated scenario probabilities, basis distributions and trading costs, this difference does not establish positive expected returns. Futures involve leverage, daily mark-to-market settlement, roll and delivery risks.
 
-## 6. 证伪条件与后续跟踪
+## 6. Falsification criteria and indicators to monitor
 
-- 能繁母猪继续去化，同时仔猪出生量、育肥存栏与实际出栏重量出现持续下降。
-- 猪肉产量收缩，冻品库存出现持续下降，而不是仅由压栏、二次育肥或政策收储推动价格短期反弹。
-- 养殖企业现金成本与实际售价的差距扩大，并反映在现金流及真实产能调整。
-- 若体重和生产效率持续抵消母猪去化、需求下滑超预期，或融资及政策支持延缓出清，复苏假设应下调。
+- Continued sow-herd contraction should be accompanied by sustained declines in piglet births, finishing inventories and slaughter weights.
+- Pork production and frozen inventories should decline persistently, rather than prices merely rebounding because of delayed marketing, secondary fattening or policy-driven stockpiling.
+- The gap between producer cash costs and realized selling prices should be reflected in actual cash flows and changes in productive capacity.
+- If heavier hogs and productivity gains continue to offset sow-herd contraction, demand falls more than expected, or financing and policy support delay capacity reduction, the recovery assumptions must be revised downward.
 
-历史验证仅取得目标120个月中37个月的母猪数据、41个月全国出场价，不能据此估计稳健滞后系数或回测交易胜率。尚未取得全国分层现金成本分布，不能把样本亏损比例外推为全国退出比例。
+Historical validation currently covers only 37 of the target 120 months for the sow herd and 41 months for the national farm-gate price. These data are insufficient to estimate robust lag coefficients or backtest trading win rates. A nationally representative distribution of cash costs has not been obtained; the loss-making share of the sample cannot be extrapolated into a national capacity-exit rate.
 
-**结论：生猪已经发生可观测的产能净去化，但供给收缩并未充分兑现。研究重点是2027年二季度供给数据，而非仅凭成本倒挂押注价格反转。**
+**Conclusion: China has undergone observable net breeding-capacity contraction, but the downstream supply response is not yet fully evident. The focus of the next research update is actual supply data in Q2 2027, not a price reversal assumed solely from negative full-cost margins.**
 
 ---
 
-本文为公开数据与情景研究，不构成投资建议。所有预测均随新数据更新；价格、交易成本与实际交割条件可能偏离测算。
+This publication is for informational and research purposes only and does not constitute investment advice. All projections are subject to revision as new data becomes available. Market prices, trading costs and delivery conditions may differ from model assumptions.

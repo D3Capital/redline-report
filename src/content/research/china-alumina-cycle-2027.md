@@ -1,39 +1,39 @@
 ---
-title: "氧化铝周期：跌破完全成本之后，千万吨潜在过剩如何出清？"
+title: "China's Alumina Cycle: Below Full Cost, Can a Potential 10.78 Million-Tonne Surplus Clear?"
 date: "2026-12-26"
-summary: "现货低于行业加权完全成本却仍高于现金成本。以真实产量、贸易、库存及成本数据测算2027年潜在供给压力，检验行业出清条件。"
+summary: "Spot alumina is trading below weighted full production cost but above estimated cash cost. Actual production, trade, inventory and cost data inform a 2027 supply stress test and the conditions required for a durable cyclical reversal."
 tag: "Published"
 version: "v1.0"
 tickers: ["SHFE: AO"]
 ---
 
-*研究数据截止：2026年12月25日（日盘）。Redline Report · 商品周期研究 002。*
+*Research cutoff: December 25, 2026 (day session). Redline Report — Commodity Cycle Research 002.*
 
-## 核心观点
+## Investment thesis
 
-**氧化铝已经进入行业亏损阶段，但尚未进入得到验证的供给出清阶段。** 与生猪不同，氧化铝工厂可以在具备现金贡献的情况下继续运行，部分一体化企业还会从下游电解铝利润中获益。新增项目爬坡、已停产产能复产及原料成本下降，都可能延迟周期反转。
+**China's alumina industry is loss-making on a full-cost basis, but a sustained supply-clearing phase has yet to be confirmed.** Unlike hog breeding, alumina refineries can continue operating as long as production makes a positive cash contribution. Vertically integrated producers may also benefit from downstream primary aluminium margins. New project ramp-ups, the restart of curtailed capacity and falling input costs could prolong the downturn.
 
-## 1. 现货与成本的错位
+## 1. Spot prices versus production costs
 
-| 指标 | 元/吨 | 统计日期 |
+| Indicator | CNY/tonne | Period |
 |---|---:|---|
-| SMM全国氧化铝现货指数 | 2,641.03 | 12月25日 |
-| AO2702日盘报价 | 2,619 | 12月25日 |
-| SMM行业加权平均完全成本 | 2,744 | 11月 |
-| SMM行业加权平均现金成本 | 2,571 | 11月 |
-| Mysteel行业加权平均完全成本 | 2,897.67 | 11月 |
+| SMM national alumina spot index | 2,641.03 | Dec 25 |
+| AO2702 day-session futures quote | 2,619 | Dec 25 |
+| SMM weighted average full cost | 2,744 | November |
+| SMM weighted average cash cost | 2,571 | November |
+| Mysteel weighted average full cost | 2,897.67 | November |
 
-来源：[SMM现货行情](https://hq.smm.cn/aluminum)、[SMM 12月3日成本分析](https://hq.smm.cn/aluminum/content/3NXW2BY67HAL2VKSDYH7GWJKCBMGL7ZQRHT2MZA)、[Mysteel 11月成本分析](https://youse.mysteel.com/a/26121408/3380E4AAE1D960A6.html)、[AO2702日盘行情](https://www.iweiai.com/hangqing/ao2702)。期货报价不是正式结算价。
+Sources: [SMM spot market data](https://hq.smm.cn/aluminum), [SMM December 3 cost analysis](https://hq.smm.cn/aluminum/content/3NXW2BY67HAL2VKSDYH7GWJKCBMGL7ZQRHT2MZA), [Mysteel November cost analysis](https://youse.mysteel.com/a/26121408/3380E4AAE1D960A6.html), [AO2702 day-session quote](https://www.iweiai.com/hangqing/ao2702). The futures quote is not an official settlement price.
 
-以当期现货与上月成本对比，SMM口径平均完全成本差额为-103元/吨，现金成本差额仍为+70元/吨。Mysteel完全成本比SMM高153.67元/吨，由于样本及统计口径可能不同，两者不可简单合并。
+Comparing the spot index with prior-month costs, the SMM full-cost margin is approximately -CNY 103/tonne, while cash-cost contribution remains positive at approximately CNY 70/tonne. Mysteel's estimate of full cost is CNY 153.67/tonne higher than SMM's. The two estimates should not be combined without reconciling their samples and methodologies.
 
-这不是精确的当日盈利数据，更不是全行业亏损产能的比例。成本本身也会变化。SMM指出11月液碱采购成本下降、进口矿成本有所回落，当月完全成本和现金成本分别较前月减少20元及21元/吨。
+This is not a precise daily profit estimate, nor a measure of the proportion of loss-making capacity. Costs themselves change. SMM reported lower caustic soda procurement costs and some relief in imported bauxite costs during November, with full and cash costs down CNY 20 and CNY 21/tonne month on month, respectively.
 
-## 2. 成本敏感性：亏损不等于停产
+## 2. Cost sensitivity: accounting losses do not imply shutdowns
 
-以SMM 11月行业加权成本为固定基准，模拟不同氧化铝售价，单位元/吨。
+Fixed-cost benchmark sensitivity using SMM's November weighted cost estimates, in CNY/tonne.
 
-| 售价 | 完全成本差额 | 现金成本差额 |
+| Selling price | Full-cost margin | Cash-cost contribution |
 |---:|---:|---:|
 | 2300 | -444 | -271 |
 | 2400 | -344 | -171 |
@@ -45,82 +45,82 @@ tickers: ["SHFE: AO"]
 | 2800 | +56 | +229 |
 | 2900 | +156 | +329 |
 
-当行业均价接近2,500—2,600元/吨时，若成本不变，平均现金贡献趋于消失，减产压力可能增加；在2,300—2,400元/吨情景下压力更大。但这不是保证价格底部的估值区间，也不能由平均成本直接推导全国退出百分比。如果烧碱、铝土矿及能源成本下降，现金成本线也将下移。
+At CNY 2,500–2,600/tonne, average cash contribution approaches zero if costs remain unchanged; curtailment pressure could intensify. A CNY 2,300–2,400/tonne scenario would impose greater cash stress. Neither range, however, represents a guaranteed price floor. A national capacity-exit percentage cannot be inferred from an average cost alone. Lower caustic soda, bauxite or energy costs would also shift the cash-cost benchmark downward.
 
-未来必须以生产基地为单位，取得实际运行产能、单位矿耗、矿源与到厂价、烧碱、煤炭、环保及赤泥处置、运输、人工、折旧等成本进行加权。只有掌握成本分布，才能测算特定价格下现金亏损产能和可能退出的供给。
+A proper capacity-weighted cost curve requires refinery-level data on operating capacity, ore consumption, bauxite origin and delivered cost, caustic soda, coal, labour, environmental and red-mud handling costs, logistics and depreciation. Only a sufficiently representative cost distribution can support estimates of cash-loss-making capacity at a particular price and potential supply removal.
 
-## 3. 供给增长仍快于主要下游
+## 3. Supply is growing faster than the principal downstream market
 
-| 指标 | 观察值（万吨） | 同比 |
+| Indicator | Observed volume (10,000 tonnes) | Change |
 |---|---:|---:|
-| 1—11月全国氧化铝产量 | 8,622.8 | +3.8% |
-| 1—11月全国电解铝产量 | 4,253.4 | +2.9% |
-| 11月氧化铝产量 | 844.9 | +5.6% |
-| 11月电解铝产量 | 378.7 | -0.6% |
-| 1—11月氧化铝进口 | 342.93 | — |
-| 1—11月氧化铝出口 | 311.89 | — |
-| 12月24日社会库存 | 730.9 | 周环比+0.9万吨 |
+| Jan–Nov national alumina output | 8,622.8 | +3.8% YoY |
+| Jan–Nov national primary aluminium output | 4,253.4 | +2.9% YoY |
+| November alumina output | 844.9 | +5.6% YoY |
+| November primary aluminium output | 378.7 | -0.6% YoY |
+| Jan–Nov alumina imports | 342.93 | — |
+| Jan–Nov alumina exports | 311.89 | — |
+| Industry inventories, Dec 24 | 730.9 | +0.9 (10,000 tonnes) WoW |
 
-来源：[国家统计局产量数据，Mysteel整理](https://news.mysteel.com/a/26121717/9633211401E215BE.html)、[海关进出口数据，Mysteel整理](https://youse.mysteel.com/a/26122116/22E29104EDE24EF1.html)、[12月24日社会库存，Mysteel经东方财富发布](https://qhweb.eastmoney.com/news/202612243963203565.html)。
+Sources: [National Bureau of Statistics production data, compiled by Mysteel](https://news.mysteel.com/a/26121717/9633211401E215BE.html), [Chinese customs trade data, compiled by Mysteel](https://youse.mysteel.com/a/26122116/22E29104EDE24EF1.html), [December 24 industry inventories, Mysteel via Eastmoney](https://qhweb.eastmoney.com/news/202612243963203565.html).
 
-11月单月净出口约6.75万吨，说明出口正在缓解国内压力；但截至11月累计仍净进口约31万吨。社会库存的范围包含产业链多环节，并非交易所可交割仓单，不能与仓单混用。国家统计局氧化铝产量与下文机构冶金级氧化铝预测口径也可能不同，不能直接拼接出实际供需差额。
+November net exports were approximately 67,500 tonnes, suggesting that exports are absorbing some domestic supply. However, China remained a cumulative net importer of approximately 310,000 tonnes through November. The industry inventory measure covers several stages of the supply chain and must not be confused with registered exchange warehouse receipts. The NBS alumina production series may also differ in scope from the metallurgical-grade forecast used below; the two should not be combined into a purported actual balance.
 
-关键在于，氧化铝的最大下游电解铝受到国内产能政策与电力供应约束，而氧化铝自身新增项目仍可能投放。若这一结构不变，需求扩张难以自动吸收全部供给增量。
+The structural issue is that China's primary aluminium industry, the principal consumer of alumina, faces domestic capacity policy and power constraints, while new alumina projects may continue to enter production. Unless that structure changes, demand growth may not absorb the full increase in supply.
 
-## 4. 2027年需要减少多少产量？
+## 4. How much output would have to be removed in 2027?
 
-[银河期货2026年10月23日铝及氧化铝专题（第4、7页）](https://www.yhqh.com.cn/upload/cn/file/2026-10/col23/1792751168888.pdf)估计，2026年冶金级氧化铝产量约9,000万吨。在2027年不发生额外减产或投产延迟的理论路径下，产量可能增加1,095万吨；出口增加只能缓解部分压力。
+[Galaxy Futures' October 23, 2026 aluminium and alumina research report (pp. 4 and 7)](https://www.yhqh.com.cn/upload/cn/file/2026-10/col23/1792751168888.pdf) estimates 2026 metallurgical-grade alumina production at approximately 90 million tonnes. Without additional curtailments or project delays, its theoretical 2027 output increment is 10.95 million tonnes. Higher exports would absorb only part of the surplus.
 
-以下按原报告分项做独立算术校验及情景推演，单位万吨；不是实际已实现数据。
+The table recalculates the balances from the report's component forecasts and theoretical output path. All quantities are in 10,000 tonnes and are scenarios, not realized results.
 
-| 项目 | 2026E | 2027理论未减产 | 2027机构减产情景 |
+| Item | 2026E | 2027 theoretical, no extra cuts | 2027 analyst curtailment scenario |
 |---|---:|---:|---:|
-| 国内产量 | 9000 | 10095 | 9250 |
-| 国内需求 | 8756 | 8817 | 8817 |
-| 净进口（负为净出口） | +4 | -200 | -200 |
-| 供需余额（重新计算） | +248 | +1078 | +233 |
+| Domestic production | 9000 | 10095 | 9250 |
+| Domestic demand | 8756 | 8817 | 8817 |
+| Net imports (negative = net exports) | +4 | -200 | -200 |
+| Supply-demand balance (recalculated) | +248 | +1078 | +233 |
 
-原报告2026、2027减产情景余额分别列为228、234万吨，与分项算术有20、1万吨差异。此处不沿用其余额，而按产量+净进口−国内需求计算。2026E为10月报告预测，亦不可替代最新实际贸易统计。
+The source reports 2026 and 2027 curtailment-case balances of 228 and 234, respectively, differing by 20 and 1 (in units of 10,000 tonnes) from the arithmetic of its components. We instead calculate production + net imports − domestic demand. The 2026E figures are October forecasts and do not replace the latest actual trade statistics.
 
-在国内需求8,817万吨、净出口200万吨的假设下：
+Assuming domestic demand of 88.17 million tonnes and net exports of 2 million tonnes in 2027:
 
-- 减少845万吨年产量，约为理论产量的8.4%，供需仍过剩233万吨。
-- 减少1,078万吨年产量，约为理论产量的10.7%，才达到新增流量平衡。
-- 若希望进一步消化100万吨既有库存，则理论上需减少1,178万吨年度产量。
+- An output reduction of 8.45 million tonnes—8.4% of theoretical production—still leaves a surplus of 2.33 million tonnes.
+- An output reduction of 10.78 million tonnes—10.7% of theoretical production—is required to reach annual flow balance.
+- Drawing down an additional 1 million tonnes of existing inventory would theoretically require reducing annual production by 11.78 million tonnes.
 
-出口敏感性如下，其他条件不变：
+Export sensitivity, holding the other assumptions constant (10,000 tonnes):
 
-| 2027净出口（万吨） | 平衡所需国内产量（万吨） | 相对理论产量需减少（万吨） |
+| 2027 net exports | Domestic output consistent with flow balance | Required output reduction vs. theoretical |
 |---:|---:|---:|
 | 0 | 8817 | 1278 |
 | 200 | 9017 | 1078 |
 | 400 | 9217 | 878 |
 | 600 | 9417 | 678 |
 
-**产量减量并不是永久退出的设计产能。** 这些数量可以由延迟投产、短期检修、开工率下降或长期关停共同贡献。若减产在年中才发生，所需年化运行产能削减将更大。
+**An annual production reduction is not the same as permanent removal of installed capacity.** It can reflect delayed commissioning, planned or unplanned maintenance, lower utilization or long-term closures. If curtailment begins only halfway through the year, the annualized operating-capacity reduction needed to deliver the same full-year savings would be greater.
 
-银河期货报告还记录2026年上半年出现约960万吨/年的预期外减产产能，多数在随后两个季度恢复。此事提示，即使出现大规模短期停车，也不能自动认定永久出清已发生。
+Galaxy Futures also reports approximately 9.6 million tonnes per year of unexpected capacity curtailment in the first half of 2026, with most of that capacity returning during the following two quarters. Even substantial temporary shutdowns are not proof that capacity has permanently exited.
 
-## 5. 原料冲击与投资命题的区别
+## 5. Feedstock shocks versus the cyclical investment thesis
 
-几内亚是重要进口铝土矿来源。如果出现真实的出口限制、物流中断或矿价上涨，可能有两种影响：抬升剩余冶炼产能成本，或直接限制氧化铝产量。前者不必然导致供给减少；后者才可能显著改变供需平衡。
+Guinea is a major source of imported bauxite. Actual export restrictions, logistics disruptions or increases in ore prices could raise the cost of remaining refinery operations, constrain physical alumina output, or both. Higher costs alone need not reduce supply; physical restrictions are more likely to alter the supply-demand balance materially.
 
-相反，如果矿价、烧碱或能源成本继续下降，低价压力会向上游传导，原有现金成本线失去支撑。应将几内亚政策变化作为可证伪的情景变量，而非预先假定限制已生效。
+Conversely, further declines in ore, caustic soda or energy costs could transmit pressure upstream, lowering the existing cash-cost benchmark. Changes in Guinean policy should be treated as a testable scenario variable, not an assumption that restrictions are already in force.
 
-## 6. 反转信号与下一阶段
+## 6. Reversal indicators and next research steps
 
-以下为研究验证条件，不是已经触发的交易信号：
+The following are validation criteria, not signals that have already been triggered:
 
-1. 全国运行产能及实际产量连续下降，同时新增投产项目显著推迟或低于原定达产节奏。
-2. 社会库存连续去化，而不仅是厂内库存向港口、在途或下游转移。
-3. 净出口持续扩张，或下游真实需求超出原先预期。
-4. 获取山东、山西、广西、河南、贵州等主要产区的企业级成本与产量数据库，识别亏损产能究竟位于成本曲线何处。
-5. 进一步建立12个月冶金级氧化铝月度供需表，与交易所远月期货、区域基差和持仓流动性交叉验证。
+1. Sustained declines in national operating capacity and actual production, alongside material delays in commissioning or slower-than-planned ramp-ups.
+2. Persistent drawdowns in industry inventories, rather than mere transfers from refineries into ports, transit or downstream stocks.
+3. Sustained growth in net exports or stronger-than-expected actual downstream demand.
+4. A refinery-level cost and production database covering major producing regions such as Shandong, Shanxi, Guangxi, Henan and Guizhou, to identify the location of loss-making capacity on the cost curve.
+5. A twelve-month monthly metallurgical-grade alumina balance, cross-checked against exchange-listed deferred futures, regional basis and contract liquidity.
 
-如果新增产量继续兑现、库存不降或成本重心进一步下移，则看涨周期反转命题不成立。若持续大幅减产和实际库存去化同时发生，则需要上调供需修复预期。
+If incremental production continues to materialize, inventories fail to fall or production costs decline further, the bullish cyclical reversal thesis is not supported. If sustained large-scale production cuts coincide with actual inventory drawdowns, the expected improvement in supply-demand conditions should be revised upward.
 
-**结论：氧化铝价格已低于行业平均完全成本，但尚未充分证明供给出清。2027年是否出现可持续周期反转，取决于投产、减产、出口与库存之间的实际净变化。当前尚无真实的全国分层现金成本数据及经验证的远月估值模型，不足以认定期货显著低估。**
+**Conclusion: alumina prices are below estimated average full cost, but meaningful supply clearance has yet to be demonstrated. Whether a durable cyclical turning point emerges in 2027 depends on the net impact of commissioning, curtailments, exports and inventory movements. Without a representative national cash-cost distribution or a validated deferred-futures valuation model, the evidence is insufficient to establish substantial futures undervaluation.**
 
 ---
 
-本文为公开资料及条件情景研究，不构成投资建议。预测可能因行业统计口径、项目执行进度、原料价格及政策变化而偏离。
+This publication is for informational and research purposes only and does not constitute investment advice. Projections may differ from actual outcomes because of statistical definitions, project execution, raw material prices and policy changes.
