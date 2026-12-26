@@ -25,9 +25,10 @@ const fmt = (date:string) => new Date(date).toLocaleDateString("en-US", {
 <Layout title="Research">
   <header>
     <h1>Research</h1>
-    <p>Independent research on cycles, companies and markets.</p>
+    <p>China’s futures markets, industrial cycles and global risks that affect supply.</p>
     {sections.length > 1 && <nav aria-label="Research sections">
       {sections.map(s => <a href={"#" + s.id}>{s.name}</a>)}
+      {entries.some(p => p.slug === "china-alumina-cycle-2027") && <a href="#record">Thesis record</a>}
     </nav>}
   </header>
   {!sections.length && <p>New reports will appear here when published.</p>}
@@ -46,6 +47,20 @@ const fmt = (date:string) => new Date(date).toLocaleDateString("en-US", {
       ))}
     </section>
   ))}
+  {entries.some(p => p.slug === "china-alumina-cycle-2027") && <section id="record">
+    <h2>Thesis record</h2>
+    <article>
+      <time datetime="2026-12-26">Dec 26, 2026</time>
+      <div>
+        <h3>China alumina · Open question</h3>
+        <p>Will refinery losses reduce supply enough to reverse the surplus in 2027? The initial assessment found little evidence of a durable reversal.</p>
+        <p><strong>What would change the assessment?</strong> Sustained cuts that outweigh restarts and new capacity, falling inventories across the supply chain and stronger export shipments. A decline in refinery stocks alone could reflect a transfer to ports.</p>
+        <p><strong>Historical simulation.</strong> The model earned CNY 4,020 across two simulated trades. An inventory rule earned CNY 5,540 across four on the same set of eligible dates. One trade accounted for the model’s entire net gain. The test did not establish a trading edge.</p>
+        <a class="issue" href="/research/china-alumina-cycle-2027/">Read the original analysis and assumptions →</a>
+        <br /><a class="issue" href="/methodology#validation">How we assess trading evidence →</a>
+      </div>
+    </article>
+  </section>}
 </Layout>
 <style>
   header,section{color:#111827;overflow-wrap:anywhere}
