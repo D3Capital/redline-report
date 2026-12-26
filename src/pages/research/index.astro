@@ -2,226 +2,65 @@
 import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 
-const title = "Research";
-
-// 拉取 research 集合
-const allPosts = await getCollection("research");
-// Serial briefings belong to their project archive, not the main report index.
-const posts = allPosts.filter((p) => !p.data.series);
-const latestBrief = (slug: string) => allPosts
-  .filter((p) => p.data.series === slug && (p.data.status ?? "published") === "published")
-  .sort((a, b) => b.data.date.localeCompare(a.data.date))[0];
-
-// 统一排序：先 Published，再 Upcoming，再 Archived；每组按日期倒序
-const statusRank = (s: string) =>
-  s === "published" ? 0 : s === "upcoming" ? 1 : s === "archived" ? 2 : 9;
-
-const safeDate = (d: any) => {
-  try {
-    return d ? new Date(d) : null;
-  } catch {
-    return null;
-  }
-};
-
-const sorted = posts
-  .map((p) => {
-    const data: any = p.data ?? {};
-    return {
-      slug: p.slug,
-      title: data.title ?? p.slug,
-      summary: data.summary ?? data.description ?? "",
-      status: (data.status ?? "published").toLowerCase(),
-      date: safeDate(data.date ?? data.publishedAt ?? data.updatedAt),
-    };
-  })
-  .sort((a, b) => {
-    const sr = statusRank(a.status) - statusRank(b.status);
-    if (sr !== 0) return sr;
-    const ad = a.date ? a.date.getTime() : 0;
-    const bd = b.date ? b.date.getTime() : 0;
-    return bd - ad;
-  });
-
-const published = sorted.filter((p) => p.status === "published");
-const upcoming = sorted.filter((p) => p.status === "upcoming");
-const archived = sorted.filter((p) => p.status === "archived");
-
-const fmt = (d: Date | null) =>
-  d
-    ? d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "2-digit" })
-    : "—";
+const entries = (await getCollection("research")).sort((a,b) =>
+  b.data.date.localeCompare(a.data.date) || a.slug.localeCompare(b.slug));
+const groups = entries.map(post => ({
+  post,
+  latest: entries.find(p => p.data.series === post.slug &&
+    (p.data.status ?? "published") === "published"),
+  status: post.data.status ?? "published"
+})).filter(({post,status}) => !post.data.series ||
+  !entries.some(parent => parent.slug === post.data.series) || status === "archived");
+const sections = [
+  { id:"reports", name:"Reports", rows:groups.filter(g => !g.latest && g.status === "published") },
+  { id:"series", name:"Research series", rows:groups.filter(g => g.latest && g.status !== "archived")
+    .sort((a,b) => b.latest!.data.date.localeCompare(a.latest!.data.date)) },
+  { id:"upcoming", name:"In progress", rows:groups.filter(g => !g.latest && g.status === "upcoming") },
+  { id:"archive", name:"Archive", rows:groups.filter(g => g.status === "archived") }
+].filter(section => section.rows.length);
+const fmt = (date:string) => new Date(date).toLocaleDateString("en-US", {
+  month:"short", day:"numeric", year:"numeric", timeZone:"UTC"
+});
 ---
-
-<Layout title={title}>
-  <header class="head">
-    <div class="kicker">RESEARCH LIBRARY</div>
-    <h1 class="h1">Research</h1>
-    <p class="sub">
-      Independent research on cycles, companies, industries and markets. Evidence first, thesis driven, and focused on where expectations diverge from fundamentals.
-    </p>
-
-    <div class="chips">
-      <span class="chip">{published.length} Published</span>
-      <span class="chip">{upcoming.length} Upcoming</span>
-      <span class="chip">{archived.length} Archived</span>
-    </div>
+<Layout title="Research">
+  <header>
+    <h1>Research</h1>
+    <p>Independent research on cycles, companies and markets.</p>
+    {sections.length > 1 && <nav aria-label="Research sections">
+      {sections.map(s => <a href={"#" + s.id}>{s.name}</a>)}
+    </nav>}
   </header>
-
-  <!-- 三块入口：让“像系统” -->
-  <section class="grid">
-    <div class="card">
-      <div class="label">LATEST</div>
-      {published.length > 0 ? (
-        <>
-          <div class="title">{published[0].title}</div>
-          <div class="meta">{fmt(published[0].date)} · Published</div>
-          {published[0].summary && <p class="desc">{published[0].summary}</p>}
-          <a class="cta" href={`/research/${published[0].slug}`}>Open report →</a>
-        </>
-      ) : (
-        <>
-          <div class="title">No published reports yet</div>
-          <div class="meta">Library is live. Publishing pipeline is ready.</div>
-          <p class="desc">
-            Add a Markdown file under <code>src/content/research/</code> and it will appear here automatically.
-          </p>
-          <a class="cta" href="/methodology">Read methodology →</a>
-        </>
-      )}
-    </div>
-
-    <div class="card">
-      <div class="label">RESEARCH PIPELINE</div>
-      <div class="title">Work in progress</div>
-      <div class="meta">Ongoing and pre-publication research</div>
-      <p class="desc">
-        Active research projects and developing theses appear here.
-      </p>
-      {upcoming.length > 0 ? (
-        <ul class="list">
-          {upcoming.slice(0, 3).map((p) => {
-            const brief = latestBrief(p.slug);
-            return <li>
-              <a href={`/research/${p.slug}`}>{p.title}</a>
-              <span class="tag">{brief ? "Ongoing" : "Upcoming"}</span>
-              {brief && (
-                <div class="brief-link">
-                  <a href={`/research/${brief.slug}`}>Latest briefing · {brief.data.date}</a>
-                </div>
-              )}
-            </li>;
-          })}
-        </ul>
-      ) : (
-        <p class="muted">No research in progress yet.</p>
-      )}
-    </div>
-
-    <div class="card">
-      <div class="label">OPERATING STANDARD</div>
-      <div class="title">Evidence standards</div>
-      <div class="meta">What qualifies as publishable</div>
-      <p class="desc">
-        Primary sources, explicit fact/interpretation split, and corrections with versioning.
-      </p>
-      <a class="cta" href="/methodology">Methodology →</a>
-      <a class="cta secondary" href="/disclosures">Disclosures →</a>
-    </div>
-  </section>
-
-  <!-- 研究索引：像“库” -->
-  <section class="index">
-    <div class="index-head">
-      <h2 class="h2">Research Index</h2>
-      <div class="hint">Sorted by status, then by date.</div>
-    </div>
-
-    {sorted.length > 0 ? (
-      <div class="table">
-        <div class="row headrow">
-          <div>Date</div>
-          <div>Report</div>
-          <div>Status</div>
-        </div>
-
-        {sorted.map((p) => (
-          <a class="row" href={`/research/${p.slug}`}>
-            <div class="date">{fmt(p.date)}</div>
-            <div class="rtitle">
-              <div class="rt">{p.title}</div>
-              {p.summary && <div class="rs">{p.summary}</div>}
-            </div>
-            <div class="status">
-              <span class={`pill ${p.status}`}>{p.status}</span>
-            </div>
-          </a>
-        ))}
-      </div>
-    ) : (
-      <div class="empty">
-        <div class="empty-title">Library initialized. No reports published yet.</div>
-        <div class="empty-sub">
-          Create <code>src/content/research/your-report.md</code> with frontmatter:
-          <code class="codeblock">
-            {`title, date, status, summary`}
-          </code>
-        </div>
-      </div>
-    )}
-  </section>
+  {!sections.length && <p>New reports will appear here when published.</p>}
+  {sections.map(({id,name,rows}) => (
+    <section id={id}>
+      <h2>{name}</h2>
+      {rows.map(({post,latest},i) => (
+        <article class:list={{lead:id === "reports" && i === 0}}>
+          <time datetime={latest?.data.date ?? post.data.date}>{fmt(latest?.data.date ?? post.data.date)}</time>
+          <div>
+            <h3><a href={"/research/" + post.slug}>{post.data.title}</a></h3>
+            <p>{post.data.summary}</p>
+            {latest && <a class="issue" href={"/research/" + latest.slug}>Latest briefing · {latest.data.title} →</a>}
+          </div>
+        </article>
+      ))}
+    </section>
+  ))}
 </Layout>
-
 <style>
-  .head { max-width: 960px; margin: 0 auto; padding: 44px 16px 18px; }
-  .kicker { font-size: 11px; letter-spacing: .14em; color: #6b7280; font-weight: 700; }
-  .h1 { font-size: 40px; margin: 8px 0 10px; color: #111827; }
-  .sub { max-width: 72ch; color: #374151; margin: 0; line-height: 1.6; }
-
-  .chips { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
-  .chip { font-size: 12px; color: #111827; background: #f3f4f6; border: 1px solid #e5e7eb; padding: 6px 10px; border-radius: 999px; }
-
-  .grid { max-width: 960px; margin: 0 auto; padding: 16px; display: grid; gap: 14px; grid-template-columns: repeat(3, 1fr); }
-  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
-
-  .card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; background: #fff; }
-  .label { font-size: 11px; letter-spacing: .14em; color: #6b7280; font-weight: 800; margin-bottom: 8px; }
-  .title { font-size: 16px; font-weight: 800; color: #111827; margin-bottom: 6px; }
-  .meta { font-size: 12px; color: #6b7280; margin-bottom: 10px; }
-  .desc { color: #374151; margin: 0 0 10px; line-height: 1.6; }
-  .muted { color: #6b7280; margin: 0; }
-
-  .cta { display: inline-block; margin-top: 6px; color: #111827; font-weight: 700; text-decoration: none; }
-  .cta.secondary { display: inline-block; margin-left: 12px; color: #374151; font-weight: 700; text-decoration: none; }
-
-  .list { margin: 10px 0 0; padding-left: 18px; color: #111827; }
-  .list li { margin: 6px 0; }
-  .list a { color: #111827; text-decoration: none; font-weight: 700; }
-  .brief-link { margin-top: 4px; font-size: 12px; }
-  .brief-link a { font-weight: 500; color: #4b5563; text-decoration: underline; }
-  .tag { font-size: 11px; margin-left: 8px; padding: 2px 8px; border-radius: 999px; border: 1px solid #e5e7eb; color: #6b7280; }
-
-  .index { max-width: 960px; margin: 0 auto; padding: 16px 16px 48px; }
-  .index-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 10px 0 10px; }
-  .h2 { margin: 0; font-size: 16px; color: #111827; }
-  .hint { font-size: 12px; color: #6b7280; }
-
-  .table { border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; background: #fff; }
-  .row { display: grid; grid-template-columns: 140px 1fr 120px; gap: 12px; padding: 12px 14px; border-top: 1px solid #e5e7eb; text-decoration: none; }
-  .headrow { background: #f9fafb; border-top: none; font-size: 12px; color: #6b7280; font-weight: 800; letter-spacing: .04em; }
-  .row:hover { background: #fcfcfd; }
-  .date { font-size: 12px; color: #6b7280; }
-  .rtitle .rt { font-weight: 800; color: #111827; }
-  .rtitle .rs { font-size: 12px; color: #6b7280; margin-top: 2px; line-height: 1.45; }
-
-  .pill { font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; border: 1px solid #e5e7eb; display: inline-block; text-transform: capitalize; }
-  .pill.published { color: #111827; background: #f3f4f6; }
-  .pill.upcoming { color: #111827; background: #fff7ed; border-color: #fed7aa; }
-  .pill.archived { color: #6b7280; background: #f9fafb; }
-
-  .empty { border: 1px dashed #d1d5db; border-radius: 12px; padding: 18px; background: #fff; }
-  .empty-title { font-weight: 900; color: #111827; margin-bottom: 8px; }
-  .empty-sub { color: #374151; font-size: 13px; line-height: 1.6; }
-  .codeblock { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 8px; background: #f3f4f6; border: 1px solid #e5e7eb; font-size: 12px; }
-  code { background: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 6px; padding: 1px 6px; font-size: 12px; }
+  header,section{color:#111827;overflow-wrap:anywhere}
+  h1,h2,h3,p{margin:0}
+  h1{font-size:clamp(36px,5vw,48px);letter-spacing:-.045em}
+  p{margin-top:7px;color:#4b5563;line-height:1.65;max-width:72ch}
+  nav{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:24px;font-size:14px;font-weight:600}
+  a{color:inherit;text-decoration:none;text-underline-offset:4px}
+  a:hover,a:focus-visible{text-decoration:underline}
+  section{margin-top:40px;scroll-margin-top:18px}
+  h2{font-size:12px;text-transform:uppercase;letter-spacing:.12em;border-bottom:2px solid;padding-bottom:10px}
+  article{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:25px 0;border-bottom:1px solid #e5e7eb}
+  time{font-size:14px;color:#545d6a;padding-top:4px;font-variant-numeric:tabular-nums}
+  h3{font-size:21px;line-height:1.3;letter-spacing:-.02em}
+  .lead h3{font-size:clamp(24px,3vw,30px)}
+  .issue{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:#982326}
+  @media(max-width:640px){article{grid-template-columns:1fr;gap:8px;padding:18px 0}}
 </style>
