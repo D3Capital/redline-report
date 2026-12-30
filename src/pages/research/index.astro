@@ -25,7 +25,7 @@ const fmt = (date:string) => new Date(date).toLocaleDateString("en-US", {
 <Layout title="Research">
   <header>
     <h1>Research</h1>
-    <p>China’s futures markets, industrial cycles and global risks that affect supply.</p>
+    <p>Global macroeconomic cycles, monetary policy, geopolitics, cross-asset markets and industry fundamentals.</p>
     {sections.length > 1 && <nav aria-label="Research sections">
       {sections.map(s => <a href={"#" + s.id}>{s.name}</a>)}
       {entries.some(p => p.slug === "china-alumina-cycle-2027") && <a href="#record">Thesis record</a>}
