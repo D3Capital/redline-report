@@ -1,21 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="512"
-  height="512"
-  viewBox="0 0 512 512"
-  role="img"
-  aria-label="Redline report favicon"
->
-  <!-- Background -->
-  <rect width="512" height="512" fill="#0B0B0B" />
-
-  <!-- Red line (slightly above center) -->
-  <rect
-    x="0"
-    y="236"
-    width="512"
-    height="8"
-    fill="#C62828"
-  />
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="Redline Report">
+  <rect width="100" height="100" rx="12" fill="#101820"/>
+  <path fill="#ffffff" fill-rule="evenodd" d="M25 81V19H50C67 19 77 28 77 41C77 52 71 60 61 63L80 81H64L45 62H38V81H25ZM38 31V50H50C59 50 65 47 65 41C65 34 59 31 50 31H38Z"/>
 </svg>
